@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ricardo Pretelt</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav id="navbar" role="navigation" aria-label="Navegación principal">
+    <a href="#hero" class="navbar-logo">Ricardo Pretelt</a>
+    <ul class="navbar-links">
+      <li><a href="#servicios">Servicios</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" aria-label="Presentación">
+    <div class="hero-inner">
+      <div class="profile-photo" aria-label="Foto de perfil de Ricardo Pretelt">
+        <img src="assets/foto-perfil.jpg" alt="Ricardo Pretelt" />
+      </div>
+      <h1 class="hero-name">Ricardo Pretelt</h1>
+      <p class="hero-subtitle">Automatización de procesos.</p>
+      <p class="hero-description">Ingeniería y análisis de datos</p>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- Hook phrase -->
+    <section id="hook" aria-label="Propuesta de valor">
+      <p class="hook-text">
+        "Automatizo las tareas repetitivas para que te dediques a lo importante"
+      </p>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" aria-label="Servicios">
+      <div style="max-width:960px;margin:0 auto;">
+        <h2 class="section-title">Servicios</h2>
+        <div class="servicios-grid">
+
+          <!-- Tarjeta 1 -->
+          <article class="card">
+            <div class="card-icon">
+              <img src="assets/servicios/automatizacion.svg" alt="Icono automatización" />
+            </div>
+            <h3 class="card-title">Automatización de tareas</h3>
+            <p class="card-body">Informes, consolidaciones y tareas repetitivas sin intervención manual. Código de calidad con versionamiento.</p>
+            <p class="card-tools">Python · Airflow · SQL · Git · GitHub</p>
+          </article>
+
+          <!-- Tarjeta 2 -->
+          <article class="card">
+            <div class="card-icon">
+              <img src="assets/servicios/reportes.svg" alt="Icono reportes" />
+            </div>
+            <h3 class="card-title">Reportes interactivos</h3>
+            <p class="card-body">Desarrollo dashboards para monitorear resultados, explorar datos y configuro alertas.</p>
+            <p class="card-tools">Power BI · Qlik · Looker</p>
+          </article>
+
+          <!-- Tarjeta 3 -->
+          <article class="card">
+            <div class="card-icon">
+              <img src="assets/servicios/analisis.svg" alt="Icono análisis de datos" />
+            </div>
+            <h3 class="card-title">Análisis de datos</h3>
+            <p class="card-body">Convierto datos en recomendaciones comerciales, de producto y de marketing.</p>
+            <p class="card-tools">Python · R · SQL · BigQuery</p>
+          </article>
+
+          <!-- Tarjeta 4 -->
+          <article class="card">
+            <div class="card-icon">
+              <img src="assets/servicios/gestion.svg" alt="Icono gestión de proyectos" />
+            </div>
+            <h3 class="card-title">Gestión de proyectos</h3>
+            <p class="card-body">Apoyo a equipos para desglosar problemas complejos en tareas pequeñas y alcanzar las metas de los interesados.</p>
+            <p class="card-tools">Agile · Scrum</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/ricardoepretelt/?locale=es" aria-label="LinkedIn">
+        <!-- LinkedIn icon -->
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+        </svg>
+      </a>
+      <a href="https://github.com/ricardopretelt" aria-label="GitHub">
+        <!-- GitHub icon -->
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+        </svg>
+      </a>
+    </div>
+    <p class="footer-copy">© 2026 Ricardo Pretelt.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

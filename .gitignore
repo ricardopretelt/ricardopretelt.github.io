@@ -1,0 +1,20 @@
+# Archivo con credenciales - NUNCA subir a git
+.env
+
+# Base de datos 
+data_files/
+*.db
+
+# Python
+__pycache__/
+*_cache/
+*.pyc
+.venv/
+tests/
+
+# Sistema
+.DS_Store
+CLAUDE.md
+.claude/
+.support_images/
+portfolio_specs.md
